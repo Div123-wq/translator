@@ -1,0 +1,6 @@
+from googletrans import Translator
+translator = Translator()
+text = input("Enter text in English: ")
+translated = translator.translate(text, src='en', dest='kn')
+print("\nKannada Translation:")
+print(translated.text)
